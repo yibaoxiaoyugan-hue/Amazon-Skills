@@ -1,0 +1,1 @@
+模拟输入见仓库 tests/test_listing_creative.py。实图待核验、空核心词、覆盖不足或缺人工批准时必须阻止交付。

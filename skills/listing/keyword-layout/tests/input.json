@@ -1,0 +1,22 @@
+{
+  "terms": [
+    {
+      "term": "USB",
+      "level": "S"
+    },
+    {
+      "term": "マイク",
+      "level": "A"
+    },
+    {
+      "term": "音声",
+      "level": "B"
+    }
+  ],
+  "fields": {
+    "title": "USB-C",
+    "st": "マイク",
+    "aplus": "音声"
+  },
+  "budget": 9
+}

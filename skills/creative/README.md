@@ -13,3 +13,13 @@
 [验收用例](amazon-a-plus-planning/tests/cases.md) · [审核清单](amazon-a-plus-planning/references/checks.md)
 
 [完整示例](../../examples/listing-creative.md) · [安装指南](../../docs/README.md) · [首页](../../README.md)
+
+## 专业技能
+
+- [A+ 模块设计](aplus-designer/SKILL.md) · aplus-designer
+- [主图规划](main-image/SKILL.md) · main-image
+- [附图与场景图](sub-image/SKILL.md) · sub-image
+- [主图视频脚本](product-video-script/SKILL.md) · product-video-script
+- [品牌故事与旗舰店](brand-story-store/SKILL.md) · brand-story-store
+
+[全流程](../../workflows/listing-creative-workflow/SKILL.md)

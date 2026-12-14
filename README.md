@@ -4,7 +4,9 @@
 
 A collection of AI workflows for Amazon sellers. Each skill documents its inputs, decision rules, expected outputs and review requirements.
 
-**v0.2.0** · 14 个分类 · 4 个可试用技能 · 4 skills available for testing
+**v0.3.0** · 14 个分类 · 14 个可试用技能 · 14 skills available for testing
+
+[全部 14 个技能与安装指南](docs/listing-creative-guide.md) · [全流程调度](workflows/listing-creative-workflow/SKILL.md)
 
 [新品生成](skills/listing/amazon-listing-generator/SKILL.md) · [老品优化](skills/listing/amazon-listing-optimization/SKILL.md) · [七图策划](skills/creative/amazon-image-planning/SKILL.md) · [A+ 策划](skills/creative/amazon-a-plus-planning/SKILL.md)
 

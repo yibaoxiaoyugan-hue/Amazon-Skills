@@ -13,3 +13,12 @@
 [验收用例](amazon-listing-optimization/tests/cases.md) · [审核清单](amazon-listing-optimization/references/checks.md)
 
 [完整示例](../../examples/listing-creative.md) · [安装指南](../../docs/README.md) · [首页](../../README.md)
+
+## 专业技能
+
+- [标题生成](title-forge/SKILL.md) · title-forge
+- [五点描述](bullet-writer/SKILL.md) · bullet-writer
+- [关键词布局](keyword-layout/SKILL.md) · keyword-layout
+- [多站点本地化](marketplace-localization/SKILL.md) · marketplace-localization
+
+[全流程](../../workflows/listing-creative-workflow/SKILL.md)
