@@ -1,6 +1,8 @@
 # 快速开始 · Quick start
 
-当前版本提供编写框架。无需安装即可打开[模拟练习](../examples/README.md)，把输入和任务交给 AI，再用预期结果核对。
+下载仓库 ZIP 并解压，在 [Listing](../skills/listing/README.md) 或 [图片策划](../skills/creative/README.md) 下选择一个直接包含 SKILL.md 的子文件夹，保留 references 与 tests。按下方安装说明加载后，用[日本站案例](../examples/listing-creative.md)验证。若同名技能已存在，先备份并对比版本，避免覆盖。
+
+无需安装即可打开[模拟练习](../examples/README.md)，把输入和任务交给 AI，再用预期结果核对。
 
 ## 创建第一个技能
 

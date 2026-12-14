@@ -1,11 +1,15 @@
-# Listing 生成与优化 · Listing optimization
+# Listing 生成与优化
 
-**规划中** · 暂无已发布技能
+## [新品 Listing 生成](amazon-listing-generator/SKILL.md)
 
-- 建议输入为说明书、目标站点、关键词。
-- 预期任务为生成本地化标题与五点，为卖点标明依据。
-- 验收时核对结论与原始资料，缺少关键输入时应说明限制。
+用户提供说明书、规格或产品资料，希望为指定亚马逊站点撰写新品标题、五点、描述和后台搜索词时使用。已有页面的诊断请用独立优化技能。
 
-在本目录下新建 `<skill-name>/SKILL.md`，通过测试后将名称、用途和链接添加到本页。
+[验收用例](amazon-listing-generator/tests/cases.md) · [审核清单](amazon-listing-generator/references/checks.md)
 
-[技能模板](../../SKILL-TEMPLATE.md) · [提交规范](../../CONTRIBUTING.md) · [返回分类索引](../../README.md)
+## [老品诊断与优化](amazon-listing-optimization/SKILL.md)
+
+已有 ASIN 页面需要文案审查、关键词布局、点击或转化下降排查、高退货整改时使用。仅有 ASIN 且无法读取页面时请求页面快照。
+
+[验收用例](amazon-listing-optimization/tests/cases.md) · [审核清单](amazon-listing-optimization/references/checks.md)
+
+[完整示例](../../examples/listing-creative.md) · [安装指南](../../docs/README.md) · [首页](../../README.md)
